@@ -12,7 +12,7 @@ from functions.log_ratio import*
 from functions.calc_performance import*
 
 
-def PCNNVIZ():
+def PCNN_SOM():
     folder = 'italy'
 
     MAX_W = 1024
@@ -110,7 +110,7 @@ def multiple_runs(num_runs : int):
     for i in tqdm.tqdm(range(num_runs), desc="Multiple Runs"):
         print()
         print(Colors.UNDERLINE + Colors.BOLD + f"Run {i+1}/{num_runs}" + Colors.ENDC)
-        perf = PCNNVIZ()
+        perf = PCNN_SOM()
         perf_list.append(perf)
 
     # Calculate average performance
